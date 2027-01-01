@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Pench",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Pench safari",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "Realistic indian forest driving game",
+  "id": "pench-safari"
+}
